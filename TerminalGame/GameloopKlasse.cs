@@ -23,12 +23,12 @@ public EventSchlafen schlafen = new();
         Hilfsklasse.Zeilenumbruch();
         player.HungerWert = 50;
         player.EnergieWert = 50;
-        Auswahl();
+        Auswahl(player);
         
     }
 
 
-    public void Auswahl()
+    public void Auswahl(Player player)
     {
         while (true)
         {   
@@ -37,6 +37,7 @@ public EventSchlafen schlafen = new();
             WriteLine("Tag {0}",player.Day);
             Hilfsklasse.Status(player);
             WriteLine("");
+            Hilfsklasse.Zeilenumbruch();
             WriteLine("Hosensuche(1)");
             WriteLine("-15 Hunger -25 Energie");
             WriteLine();
@@ -44,6 +45,7 @@ public EventSchlafen schlafen = new();
             WriteLine("-15 Hunger -25 Energie");
             WriteLine();
             WriteLine("Schlafen(3)");
+            WriteLine("-20 Hunger -5 Energie");
             WriteLine();
             WriteLine("***WÄHLE AUS***");          
             string? userpick = ReadLine();
@@ -56,19 +58,34 @@ public EventSchlafen schlafen = new();
                     {
                     case (1):
                             hose.Hosensuche(player);
+                            Hilfsklasse.NewEnergie = player.EnergieWert - 25;
+                            player.EnergieWert = Hilfsklasse.NewEnergie;
+
+                            Hilfsklasse.NewHunger = player.HungerWert - 15;
+                            player.HungerWert = Hilfsklasse.NewHunger;
                             break;
 
                     case (2):
                             suche.EssenSuchen(player);
+                            Hilfsklasse.NewEnergie = player.EnergieWert - 15;
+                            player.EnergieWert = Hilfsklasse.NewEnergie;
+
+                            Hilfsklasse.NewHunger = player.HungerWert - 5;
+                            player.HungerWert = Hilfsklasse.NewHunger;
                             break;
                         
                     case (3):
                             schlafen.Schlafen(player);
+                            Hilfsklasse.NewEnergie = player.EnergieWert - 5;
+                            player.EnergieWert = Hilfsklasse.NewEnergie;
+
+                            Hilfsklasse.NewHunger = player.HungerWert - 25;
+                            player.HungerWert = Hilfsklasse.NewHunger;
                             break;
 
 
                     }
-                    Hilfsklasse.IsGameover(player);
+                    
                     
                     
                 
