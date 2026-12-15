@@ -20,9 +20,11 @@ class EventSchlafen
                 player.EnergieWert = Hilfsklasse.NewEnergie;
                 break;
 
+
+
             case 2:
                 Clear();
-                WriteLine("""Du findest beim Herumstreifen eine offene Scheune und entscheidest dich dafür, die Nacht dort zu verbringen. Das Stroh ist gemütlich und weich und du brauchst nicht lange, um wegzudösen. Allerdings kannst du nicht einschlafen. Da ist so ein Gefühl..... Das Gefühl, beobachtet zu werden. """);
+                WriteLine("""Du findest beim Herumstreunern eine offene Scheune und entscheidest dich dafür, die Nacht dort zu verbringen. Das Stroh ist gemütlich und weich und du brauchst nicht lange, um wegzudösen. Allerdings kannst du nicht einschlafen. Da ist so ein Gefühl..... Das Gefühl, beobachtet zu werden. """);
                 WriteLine("""Du schaust dich verschlafen um. Dann entdeckst du es!!!""");
                 ReadKey();
                 System.Threading.Thread.Sleep(1000);
@@ -64,6 +66,7 @@ class EventSchlafen
                 break;
 
             case 3:
+                
                 
                 break;
 

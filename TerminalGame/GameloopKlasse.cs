@@ -2,7 +2,10 @@
 
 class Gameloop
 {
+// Eigenschaften
 int Ergebnis {get; set;}
+
+// Obejekte 
 public Player player = new();// Spielerobjekt erstellt // Neue Schreibweise
 public EventEssensuchen suche = new();
 public EventHosenSuche hose = new();
